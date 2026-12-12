@@ -29,3 +29,7 @@ Backend in Go using the Gin framework to generate REST API
 
 <ins>Запуск приложения</ins><br/>
 go run main.go<br>
+
+---
+
+Автор — Сергей Клюйков · портфолио: [sergkl.ru](https://sergkl.ru/ru/)
